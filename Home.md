@@ -69,3 +69,6 @@ Welcome to the book-shop wiki!
 
 7.订单功能
 
+
+# 参考文档
+[商城网站开发订单表结构的设计思路](https://www.chuangluo.com/news_532.html)
