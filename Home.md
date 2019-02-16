@@ -4,14 +4,14 @@ Welcome to the book-shop wiki!
 仿照[京东图书](https://book.jd.com/)设计
 
 
-# 功能
+# 一、功能
 - 搜索功能
 - 登录功能
 - 后台管理功能
 - 前台展示功能
 - 爬虫爬取数据功能
 
-# 数据信息
+# 二、数据信息
 
 ## 图书信息
 - 商品ID
@@ -42,3 +42,7 @@ Welcome to the book-shop wiki!
 - 总额
 - 订单状态
 - 订单创建时间
+
+# 三、数据库设计
+
+
