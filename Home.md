@@ -53,10 +53,16 @@ Welcome to the book-shop wiki!
 # 四、开发计划
 
 1.需求整理
+
 2.表设计
+
 3.使用SpringBoot+MyBatis开发
+
 4.用户登录、权限管理
+
 5.商品发布、展示
+
 6.购物车功能
+
 7.订单功能
 
